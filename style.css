@@ -1,0 +1,206 @@
+/* Set margin dan padding ke nilai nol untuk semua elemen HTML untuk menciptakan konsistensi dalam tata letak */
+*,
+html{
+ margin: 0;
+ padding: 0;   
+}
+
+/* Menggunakan font yang lebih bagus */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Mengatur tampilan dan tata letak untuk footer halaman */
+.footer {
+    height: 100px; /* Tinggi footer */
+    background-color: #008000; /* Warna latar belakang */
+    display: flex; /* Menggunakan flexbox untuk tata letak */
+    justify-content: center; /* Pusatkan konten secara horizontal */
+    align-items: center; /* Pusatkan konten secara vertikal */
+    border-top: 2px solid #ccc; /* Garis pembatas antara footer dan konten */
+}
+
+.welcome-container {
+    text-align: center; /* Menempatkan teks di tengah */
+    margin: 20px; /* Memberi ruang di sekitar teks */
+    padding: 20px; /* Memberi padding di dalam container */
+    background-color: #f0f0f0; /* Warna latar belakang untuk container */
+    border-radius: 8px; /* Membulatkan sudut container */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Memberikan efek bayangan */
+}
+
+.welcome-container h2 {
+    color: #333; /* Warna teks untuk judul */
+}
+
+.welcome-container p {
+    color: #666; /* Warna teks untuk paragraf */
+}
+
+
+/* Mengatur tampilan untuk judul di dalam footer */
+.ATAS {
+    font-size: 24px; /* Ukuran teks */
+    color: white; /* Warna teks */
+    margin: 0; /* Hilangkan margin */
+}
+
+/* Mengatur tampilan untuk navigasi di atas halaman */
+.Navbar {
+    background-color: hsl(0, 0%, 100%); /* Warna latar belakang */
+    width: 100%; /* Mengubah lebar menjadi 100% untuk mengisi lebar layar */
+    height: auto; /* Mengatur tinggi secara otomatis sesuai konten */
+    padding-top: 10px; /* Spasi atas */
+    box-sizing: border-box; /* Menghitung padding dan border dalam width dan height */
+    border-bottom: 2px solid #ccc; /* Garis pembatas antara navbar dan konten */
+}
+
+/* Mengatur tata letak dan tampilan untuk elemen-elemen dalam navigasi */
+.ul-Navbar {
+    display: flex; /* Menggunakan flexbox untuk tata letak */
+    flex-direction: row; /* Mengubah susunan elemen menjadi horizontal */
+    justify-content: center; /* Menyelaraskan item di tengah secara horizontal */
+    align-items: center; /* Pusatkan item di dalam navbar secara vertikal */
+    list-style: none; /* Hilangkan tanda list */
+    padding: 0; /* Hilangkan padding */
+    margin: 0; /* Menghilangkan margin default */
+}
+
+/* Mengatur tampilan untuk item navigasi dalam daftar */
+.li-navbar {
+    padding: 10px 20px; /* Penyesuaian padding untuk memperbesar area klik */
+    margin: 0 10px; /* Jarak antar item */
+    color: white; /* Warna teks */
+    font-size: 14px; /* Ukuran teks */
+    cursor: pointer; /* Ubah kursor saat dihover */
+    transition: background-color 0.3s ease; /* Efek transisi */
+    border-radius: 5px; /* Membuat sudut elemen menjadi bulat */
+}
+/* Efek saat item navigasi dihover */
+.li-navbar:hover,
+.li-navbar:active {
+    background-color: rgb(7, 229, 199); /* Warna latar belakang */
+    transition: .5s ease-in-out; /* Efek transisi */
+    transition-delay: .3s; /* Penundaan transisi */
+}
+
+/* Mengatur tampilan untuk tautan navigasi */
+.a-navbar{
+    color: white; /* Warna teks */
+    text-decoration: none; /* Hilangkan garis bawah tautan */
+    font-weight: bold; /* Ketebalan teks */
+}
+
+
+
+/*------------------css pegawai, pelanggan, sepatu dan  transaksi---------------------------*/
+/* CSS untuk tema warna hijau */
+body {
+    font-family: Arial, sans-serif; /* Menggunakan font Arial untuk keseragaman */
+    background-color: #f0f0f0; /* Warna latar belakang */
+    background-image: url('tenda.jpeg'); /* Menambahkan gambar sebagai background */
+    background-size: cover; /* Mengatur ukuran gambar agar mengisi area background */
+    background-position: center; /* Menyelaraskan gambar ke tengah */
+    background-repeat: no-repeat; /* Menonaktifkan pengulangan gambar */
+    background-attachment: fixed; /* Membuat gambar tetap dalam ukurannya */
+}
+
+.judul {
+    color: #008000; /* Warna hijau untuk judul */
+    margin-bottom: 20px; /* Ubah margin bottom menjadi 20px */
+    margin-top: 20px; /* Tambahkan margin top menjadi 20px */
+    text-align: center; /* Teks menjadi tengah */
+    padding: 10px 0; /* Beri ruang 10px di atas dan di bawah teks */
+    text-align: center; /* Menempatkan teks di tengah */
+    margin: 20px; /* Memberi ruang di sekitar teks */
+    padding: 20px; /* Memberi padding di dalam container */
+    background-color: #f0f0f0; /* Warna latar belakang untuk container */
+    border-radius: 8px; /* Membulatkan sudut container */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Memberikan efek bayangan */
+
+}
+
+.daftar_login{
+    color: #008000; /* Warna hijau untuk judul */
+    margin-bottom: 20px; /* Ubah margin bottom menjadi 20px */
+    margin-top: 20px; /* Tambahkan margin top menjadi 20px */
+    text-align: center; /* Teks menjadi tengah */
+    padding: 10px 0; /* Beri ruang 10px di atas dan di bawah teks */
+    background-color: #f0f0f0; /* Warna latar belakang untuk container */
+}
+
+
+.form-container {
+    max-width: 300px; /* Mengurangi lebar form container */
+    margin: 50px auto 20px; /* Menengahkan form container dan menurunkannya dari atas */
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.form-label {
+    font-weight: bold;
+    text-align: center;
+    font-size: 15px; /* Mengubah ukuran font menjadi 20px */
+    color: #4CAF50;
+
+}
+
+.form-input {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+.form-submit {
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: background-color 0.3s;
+}
+
+.form-submit:hover {
+    background-color: #45a049;
+}
+
+a {
+    text-decoration: none;
+}
+
+a button {
+    background-color: #008CBA;
+}
+
+a button:hover {
+    background-color: #005f6b;
+}
+
+
+table {
+    width: 100%; /* Lebar tabel */
+    border-collapse: collapse; /* Menghilangkan double borders */
+    margin-top: 20px; /* Ruang atas */
+    background-color: white; /* Warna latar belakang tabel */
+}
+
+/* CSS untuk header tabel */
+th, td {
+    border: 1px solid #008000; /* Warna hijau untuk border tabel */
+    padding: 8px; /* Ruang di dalam sel */
+    text-align: left; /* Posisi teks ke kiri */
+}
+
+/* CSS untuk header tabel */
+th {
+    background-color: #006400; /* Warna hijau gelap untuk header tabel */
+    color: white; /* Warna teks putih */
+}
